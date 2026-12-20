@@ -1,0 +1,42 @@
+{
+  "english_zip": {
+    "path": "source_archives\\English Bible.zip",
+    "sha256": "fda5377bab5409f281e98a62bc6690192aff56d9016ac3a9772ff5a16cab7cd2"
+  },
+  "swahili_zip": {
+    "path": "source_archives\\swahili.zip",
+    "sha256": "5c9ef6969f0a1b5ffc34a2330f22a68a9ef1c121d8f8c1c22d896c241b00c6bb"
+  },
+  "books": 66,
+  "english_verses": 31102,
+  "swahili_verses": 31102,
+  "english_unique_references": 31102,
+  "swahili_unique_references": 31102,
+  "reference_gaps": {
+    "english_only": [],
+    "swahili_only": []
+  },
+  "duplicate_english": 0,
+  "duplicate_swahili": 0,
+  "chapter_mismatches": [],
+  "verse_count_mismatches": [],
+  "errors": [],
+  "unknown_warnings": [],
+  "known_source_warnings": [
+    {
+      "severity": "warning",
+      "kind": "embedded_extra_content",
+      "source_file": "Bible/Job/Job_42.txt",
+      "source_line": null,
+      "message": "Ignored 2461 lines whose reference did not match the expected book/chapter."
+    },
+    {
+      "severity": "warning",
+      "kind": "embedded_extra_content",
+      "source_file": "Bible/Lamentations/Lamentations_05.txt",
+      "source_line": null,
+      "message": "Ignored 10637 lines whose reference did not match the expected book/chapter."
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,8 @@
+{
+  "database": "C:\\Dev\\Projects\\BibleApp\\bible_data\\output\\bible.db",
+  "books": 66,
+  "chapters": 1189,
+  "verses_per_translation": 31102,
+  "verses_total": 62204,
+  "integrity": "ok"
+}

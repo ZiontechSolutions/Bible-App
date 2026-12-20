@@ -1,0 +1,993 @@
+[
+  {
+    "id": 1,
+    "number": 1,
+    "testament": "OT",
+    "english_name": "Genesis",
+    "english_folder": "Genesis",
+    "english_aliases": [
+      "Genesis"
+    ],
+    "swahili_name": "Mwanzo",
+    "swahili_folder": "Mwanzo",
+    "swahili_aliases": [
+      "Mwanzo"
+    ]
+  },
+  {
+    "id": 2,
+    "number": 2,
+    "testament": "OT",
+    "english_name": "Exodus",
+    "english_folder": "Exodus",
+    "english_aliases": [
+      "Exodus"
+    ],
+    "swahili_name": "Kutoka",
+    "swahili_folder": "Kutoka",
+    "swahili_aliases": [
+      "Kutoka"
+    ]
+  },
+  {
+    "id": 3,
+    "number": 3,
+    "testament": "OT",
+    "english_name": "Leviticus",
+    "english_folder": "Leviticus",
+    "english_aliases": [
+      "Leviticus"
+    ],
+    "swahili_name": "Walawi",
+    "swahili_folder": "Walawi",
+    "swahili_aliases": [
+      "Walawi"
+    ]
+  },
+  {
+    "id": 4,
+    "number": 4,
+    "testament": "OT",
+    "english_name": "Numbers",
+    "english_folder": "Numbers",
+    "english_aliases": [
+      "Numbers"
+    ],
+    "swahili_name": "Hesabu",
+    "swahili_folder": "Hesabu",
+    "swahili_aliases": [
+      "Hesabu"
+    ]
+  },
+  {
+    "id": 5,
+    "number": 5,
+    "testament": "OT",
+    "english_name": "Deuteronomy",
+    "english_folder": "Deuteronomy",
+    "english_aliases": [
+      "Deuteronomy"
+    ],
+    "swahili_name": "Kumbukumbu la Torati",
+    "swahili_folder": "Kumbukumbu_la_Torati",
+    "swahili_aliases": [
+      "Kumbukumbu la Torati"
+    ]
+  },
+  {
+    "id": 6,
+    "number": 6,
+    "testament": "OT",
+    "english_name": "Joshua",
+    "english_folder": "Joshua",
+    "english_aliases": [
+      "Joshua"
+    ],
+    "swahili_name": "Yoshua",
+    "swahili_folder": "Yoshua",
+    "swahili_aliases": [
+      "Yoshua"
+    ]
+  },
+  {
+    "id": 7,
+    "number": 7,
+    "testament": "OT",
+    "english_name": "Judges",
+    "english_folder": "Judges",
+    "english_aliases": [
+      "Judges"
+    ],
+    "swahili_name": "Waamuzi",
+    "swahili_folder": "Waamuzi",
+    "swahili_aliases": [
+      "Waamuzi"
+    ]
+  },
+  {
+    "id": 8,
+    "number": 8,
+    "testament": "OT",
+    "english_name": "Ruth",
+    "english_folder": "Ruth",
+    "english_aliases": [
+      "Ruth"
+    ],
+    "swahili_name": "Ruthu",
+    "swahili_folder": "Ruthu",
+    "swahili_aliases": [
+      "Ruthu"
+    ]
+  },
+  {
+    "id": 9,
+    "number": 9,
+    "testament": "OT",
+    "english_name": "1 Samuel",
+    "english_folder": "1 Samuel",
+    "english_aliases": [
+      "1 Samuel"
+    ],
+    "swahili_name": "1 Samweli",
+    "swahili_folder": "1_Samweli",
+    "swahili_aliases": [
+      "1 Samweli"
+    ]
+  },
+  {
+    "id": 10,
+    "number": 10,
+    "testament": "OT",
+    "english_name": "2 Samuel",
+    "english_folder": "2 Samuel",
+    "english_aliases": [
+      "2 Samuel"
+    ],
+    "swahili_name": "2 Samweli",
+    "swahili_folder": "2_Samweli",
+    "swahili_aliases": [
+      "2 Samweli"
+    ]
+  },
+  {
+    "id": 11,
+    "number": 11,
+    "testament": "OT",
+    "english_name": "1 Kings",
+    "english_folder": "1 Kings",
+    "english_aliases": [
+      "1 Kings"
+    ],
+    "swahili_name": "1 Wafalme",
+    "swahili_folder": "1_Wafalme",
+    "swahili_aliases": [
+      "1 Wafalme"
+    ]
+  },
+  {
+    "id": 12,
+    "number": 12,
+    "testament": "OT",
+    "english_name": "2 Kings",
+    "english_folder": "2 Kings",
+    "english_aliases": [
+      "2 Kings"
+    ],
+    "swahili_name": "2 Wafalme",
+    "swahili_folder": "2_Wafalme",
+    "swahili_aliases": [
+      "2 Wafalme"
+    ]
+  },
+  {
+    "id": 13,
+    "number": 13,
+    "testament": "OT",
+    "english_name": "1 Chronicles",
+    "english_folder": "1 Chronicles",
+    "english_aliases": [
+      "1 Chronicles"
+    ],
+    "swahili_name": "1 Mambo ya Nyakati",
+    "swahili_folder": "1_Mambo_ya_Nyakati",
+    "swahili_aliases": [
+      "1 Mambo ya Nyakati"
+    ]
+  },
+  {
+    "id": 14,
+    "number": 14,
+    "testament": "OT",
+    "english_name": "2 Chronicles",
+    "english_folder": "2 Chronicles",
+    "english_aliases": [
+      "2 Chronicles"
+    ],
+    "swahili_name": "2 Mambo ya Nyakati",
+    "swahili_folder": "2_Mambo_ya_Nyakati",
+    "swahili_aliases": [
+      "2 Mambo ya Nyakati"
+    ]
+  },
+  {
+    "id": 15,
+    "number": 15,
+    "testament": "OT",
+    "english_name": "Ezra",
+    "english_folder": "Ezra",
+    "english_aliases": [
+      "Ezra"
+    ],
+    "swahili_name": "Ezra",
+    "swahili_folder": "Ezra",
+    "swahili_aliases": [
+      "Ezra"
+    ]
+  },
+  {
+    "id": 16,
+    "number": 16,
+    "testament": "OT",
+    "english_name": "Nehemiah",
+    "english_folder": "Nehemiah",
+    "english_aliases": [
+      "Nehemiah"
+    ],
+    "swahili_name": "Nehemia",
+    "swahili_folder": "Nehemia",
+    "swahili_aliases": [
+      "Nehemia"
+    ]
+  },
+  {
+    "id": 17,
+    "number": 17,
+    "testament": "OT",
+    "english_name": "Esther",
+    "english_folder": "Esther",
+    "english_aliases": [
+      "Esther"
+    ],
+    "swahili_name": "Esta",
+    "swahili_folder": "Esta",
+    "swahili_aliases": [
+      "Esta"
+    ]
+  },
+  {
+    "id": 18,
+    "number": 18,
+    "testament": "OT",
+    "english_name": "Job",
+    "english_folder": "Job",
+    "english_aliases": [
+      "Job"
+    ],
+    "swahili_name": "Ayubu",
+    "swahili_folder": "Ayubu",
+    "swahili_aliases": [
+      "Ayubu"
+    ]
+  },
+  {
+    "id": 19,
+    "number": 19,
+    "testament": "OT",
+    "english_name": "Psalms",
+    "english_folder": "Psalms",
+    "english_aliases": [
+      "Psalms",
+      "Psalm"
+    ],
+    "swahili_name": "Zaburi",
+    "swahili_folder": "Zaburi",
+    "swahili_aliases": [
+      "Zaburi"
+    ]
+  },
+  {
+    "id": 20,
+    "number": 20,
+    "testament": "OT",
+    "english_name": "Proverbs",
+    "english_folder": "Proverbs",
+    "english_aliases": [
+      "Proverbs"
+    ],
+    "swahili_name": "Mithali",
+    "swahili_folder": "Mithali",
+    "swahili_aliases": [
+      "Mithali"
+    ]
+  },
+  {
+    "id": 21,
+    "number": 21,
+    "testament": "OT",
+    "english_name": "Ecclesiastes",
+    "english_folder": "Ecclesiastes",
+    "english_aliases": [
+      "Ecclesiastes"
+    ],
+    "swahili_name": "Mhubiri",
+    "swahili_folder": "Mhubiri",
+    "swahili_aliases": [
+      "Mhubiri"
+    ]
+  },
+  {
+    "id": 22,
+    "number": 22,
+    "testament": "OT",
+    "english_name": "Song of Solomon",
+    "english_folder": "Song of Solomon",
+    "english_aliases": [
+      "Song of Solomon"
+    ],
+    "swahili_name": "Wimbo Ulio Bora",
+    "swahili_folder": "Wimbo_Ulio_Bora",
+    "swahili_aliases": [
+      "Wimbo Ulio Bora"
+    ]
+  },
+  {
+    "id": 23,
+    "number": 23,
+    "testament": "OT",
+    "english_name": "Isaiah",
+    "english_folder": "Isaiah",
+    "english_aliases": [
+      "Isaiah"
+    ],
+    "swahili_name": "Isaya",
+    "swahili_folder": "Isaya",
+    "swahili_aliases": [
+      "Isaya"
+    ]
+  },
+  {
+    "id": 24,
+    "number": 24,
+    "testament": "OT",
+    "english_name": "Jeremiah",
+    "english_folder": "Jeremiah",
+    "english_aliases": [
+      "Jeremiah"
+    ],
+    "swahili_name": "Yeremia",
+    "swahili_folder": "Yeremia",
+    "swahili_aliases": [
+      "Yeremia"
+    ]
+  },
+  {
+    "id": 25,
+    "number": 25,
+    "testament": "OT",
+    "english_name": "Lamentations",
+    "english_folder": "Lamentations",
+    "english_aliases": [
+      "Lamentations"
+    ],
+    "swahili_name": "Maombolezo",
+    "swahili_folder": "Maombolezo",
+    "swahili_aliases": [
+      "Maombolezo"
+    ]
+  },
+  {
+    "id": 26,
+    "number": 26,
+    "testament": "OT",
+    "english_name": "Ezekiel",
+    "english_folder": "Ezekiel",
+    "english_aliases": [
+      "Ezekiel"
+    ],
+    "swahili_name": "Ezekieli",
+    "swahili_folder": "Ezekieli",
+    "swahili_aliases": [
+      "Ezekieli"
+    ]
+  },
+  {
+    "id": 27,
+    "number": 27,
+    "testament": "OT",
+    "english_name": "Daniel",
+    "english_folder": "Daniel",
+    "english_aliases": [
+      "Daniel"
+    ],
+    "swahili_name": "Danieli",
+    "swahili_folder": "Danieli",
+    "swahili_aliases": [
+      "Danieli"
+    ]
+  },
+  {
+    "id": 28,
+    "number": 28,
+    "testament": "OT",
+    "english_name": "Hosea",
+    "english_folder": "Hosea",
+    "english_aliases": [
+      "Hosea"
+    ],
+    "swahili_name": "Hosea",
+    "swahili_folder": "Hosea",
+    "swahili_aliases": [
+      "Hosea"
+    ]
+  },
+  {
+    "id": 29,
+    "number": 29,
+    "testament": "OT",
+    "english_name": "Joel",
+    "english_folder": "Joel",
+    "english_aliases": [
+      "Joel"
+    ],
+    "swahili_name": "Yoeli",
+    "swahili_folder": "Yoeli",
+    "swahili_aliases": [
+      "Yoeli"
+    ]
+  },
+  {
+    "id": 30,
+    "number": 30,
+    "testament": "OT",
+    "english_name": "Amos",
+    "english_folder": "Amos",
+    "english_aliases": [
+      "Amos"
+    ],
+    "swahili_name": "Amosi",
+    "swahili_folder": "Amosi",
+    "swahili_aliases": [
+      "Amosi"
+    ]
+  },
+  {
+    "id": 31,
+    "number": 31,
+    "testament": "OT",
+    "english_name": "Obadiah",
+    "english_folder": "Obadiah",
+    "english_aliases": [
+      "Obadiah"
+    ],
+    "swahili_name": "Obadia",
+    "swahili_folder": "Obadia",
+    "swahili_aliases": [
+      "Obadia"
+    ]
+  },
+  {
+    "id": 32,
+    "number": 32,
+    "testament": "OT",
+    "english_name": "Jonah",
+    "english_folder": "Jonah",
+    "english_aliases": [
+      "Jonah"
+    ],
+    "swahili_name": "Yona",
+    "swahili_folder": "Yona",
+    "swahili_aliases": [
+      "Yona"
+    ]
+  },
+  {
+    "id": 33,
+    "number": 33,
+    "testament": "OT",
+    "english_name": "Micah",
+    "english_folder": "Micah",
+    "english_aliases": [
+      "Micah"
+    ],
+    "swahili_name": "Mika",
+    "swahili_folder": "Mika",
+    "swahili_aliases": [
+      "Mika"
+    ]
+  },
+  {
+    "id": 34,
+    "number": 34,
+    "testament": "OT",
+    "english_name": "Nahum",
+    "english_folder": "Nahum",
+    "english_aliases": [
+      "Nahum"
+    ],
+    "swahili_name": "Nahumu",
+    "swahili_folder": "Nahumu",
+    "swahili_aliases": [
+      "Nahumu"
+    ]
+  },
+  {
+    "id": 35,
+    "number": 35,
+    "testament": "OT",
+    "english_name": "Habakkuk",
+    "english_folder": "Habakkuk",
+    "english_aliases": [
+      "Habakkuk"
+    ],
+    "swahili_name": "Habakuki",
+    "swahili_folder": "Habakuki",
+    "swahili_aliases": [
+      "Habakuki"
+    ]
+  },
+  {
+    "id": 36,
+    "number": 36,
+    "testament": "OT",
+    "english_name": "Zephaniah",
+    "english_folder": "Zephaniah",
+    "english_aliases": [
+      "Zephaniah"
+    ],
+    "swahili_name": "Sefania",
+    "swahili_folder": "Sefania",
+    "swahili_aliases": [
+      "Sefania"
+    ]
+  },
+  {
+    "id": 37,
+    "number": 37,
+    "testament": "OT",
+    "english_name": "Haggai",
+    "english_folder": "Haggai",
+    "english_aliases": [
+      "Haggai"
+    ],
+    "swahili_name": "Hagai",
+    "swahili_folder": "Hagai",
+    "swahili_aliases": [
+      "Hagai"
+    ]
+  },
+  {
+    "id": 38,
+    "number": 38,
+    "testament": "OT",
+    "english_name": "Zechariah",
+    "english_folder": "Zechariah",
+    "english_aliases": [
+      "Zechariah"
+    ],
+    "swahili_name": "Zekaria",
+    "swahili_folder": "Zekaria",
+    "swahili_aliases": [
+      "Zekaria"
+    ]
+  },
+  {
+    "id": 39,
+    "number": 39,
+    "testament": "OT",
+    "english_name": "Malachi",
+    "english_folder": "Malachi",
+    "english_aliases": [
+      "Malachi"
+    ],
+    "swahili_name": "Malaki",
+    "swahili_folder": "Malaki",
+    "swahili_aliases": [
+      "Malaki"
+    ]
+  },
+  {
+    "id": 40,
+    "number": 40,
+    "testament": "NT",
+    "english_name": "Matthew",
+    "english_folder": "Matthew",
+    "english_aliases": [
+      "Matthew"
+    ],
+    "swahili_name": "Mathayo",
+    "swahili_folder": "Mathayo",
+    "swahili_aliases": [
+      "Mathayo"
+    ]
+  },
+  {
+    "id": 41,
+    "number": 41,
+    "testament": "NT",
+    "english_name": "Mark",
+    "english_folder": "Mark",
+    "english_aliases": [
+      "Mark"
+    ],
+    "swahili_name": "Marko",
+    "swahili_folder": "Marko",
+    "swahili_aliases": [
+      "Marko"
+    ]
+  },
+  {
+    "id": 42,
+    "number": 42,
+    "testament": "NT",
+    "english_name": "Luke",
+    "english_folder": "Luke",
+    "english_aliases": [
+      "Luke"
+    ],
+    "swahili_name": "Luka",
+    "swahili_folder": "Luka",
+    "swahili_aliases": [
+      "Luka"
+    ]
+  },
+  {
+    "id": 43,
+    "number": 43,
+    "testament": "NT",
+    "english_name": "John",
+    "english_folder": "John",
+    "english_aliases": [
+      "John"
+    ],
+    "swahili_name": "Yohana",
+    "swahili_folder": "Yohana",
+    "swahili_aliases": [
+      "Yohana"
+    ]
+  },
+  {
+    "id": 44,
+    "number": 44,
+    "testament": "NT",
+    "english_name": "Acts",
+    "english_folder": "Acts",
+    "english_aliases": [
+      "Acts"
+    ],
+    "swahili_name": "Matendo",
+    "swahili_folder": "Matendo",
+    "swahili_aliases": [
+      "Matendo"
+    ]
+  },
+  {
+    "id": 45,
+    "number": 45,
+    "testament": "NT",
+    "english_name": "Romans",
+    "english_folder": "Romans",
+    "english_aliases": [
+      "Romans"
+    ],
+    "swahili_name": "Warumi",
+    "swahili_folder": "Warumi",
+    "swahili_aliases": [
+      "Warumi"
+    ]
+  },
+  {
+    "id": 46,
+    "number": 46,
+    "testament": "NT",
+    "english_name": "1 Corinthians",
+    "english_folder": "1 Corinthians",
+    "english_aliases": [
+      "1 Corinthians"
+    ],
+    "swahili_name": "1 Wakorintho",
+    "swahili_folder": "1_Wakorintho",
+    "swahili_aliases": [
+      "1 Wakorintho"
+    ]
+  },
+  {
+    "id": 47,
+    "number": 47,
+    "testament": "NT",
+    "english_name": "2 Corinthians",
+    "english_folder": "2 Corinthians",
+    "english_aliases": [
+      "2 Corinthians"
+    ],
+    "swahili_name": "2 Wakorintho",
+    "swahili_folder": "2_Wakorintho",
+    "swahili_aliases": [
+      "2 Wakorintho"
+    ]
+  },
+  {
+    "id": 48,
+    "number": 48,
+    "testament": "NT",
+    "english_name": "Galatians",
+    "english_folder": "Galatians",
+    "english_aliases": [
+      "Galatians"
+    ],
+    "swahili_name": "Wagalatia",
+    "swahili_folder": "Wagalatia",
+    "swahili_aliases": [
+      "Wagalatia"
+    ]
+  },
+  {
+    "id": 49,
+    "number": 49,
+    "testament": "NT",
+    "english_name": "Ephesians",
+    "english_folder": "Ephesians",
+    "english_aliases": [
+      "Ephesians"
+    ],
+    "swahili_name": "Waefeso",
+    "swahili_folder": "Waefeso",
+    "swahili_aliases": [
+      "Waefeso"
+    ]
+  },
+  {
+    "id": 50,
+    "number": 50,
+    "testament": "NT",
+    "english_name": "Philippians",
+    "english_folder": "Philippians",
+    "english_aliases": [
+      "Philippians"
+    ],
+    "swahili_name": "Wafilipi",
+    "swahili_folder": "Wafilipi",
+    "swahili_aliases": [
+      "Wafilipi"
+    ]
+  },
+  {
+    "id": 51,
+    "number": 51,
+    "testament": "NT",
+    "english_name": "Colossians",
+    "english_folder": "Colossians",
+    "english_aliases": [
+      "Colossians"
+    ],
+    "swahili_name": "Wakolosai",
+    "swahili_folder": "Wakolosai",
+    "swahili_aliases": [
+      "Wakolosai"
+    ]
+  },
+  {
+    "id": 52,
+    "number": 52,
+    "testament": "NT",
+    "english_name": "1 Thessalonians",
+    "english_folder": "1 Thessalonians",
+    "english_aliases": [
+      "1 Thessalonians"
+    ],
+    "swahili_name": "1 Wathesalonike",
+    "swahili_folder": "1_Wathesalonike",
+    "swahili_aliases": [
+      "1 Wathesalonike"
+    ]
+  },
+  {
+    "id": 53,
+    "number": 53,
+    "testament": "NT",
+    "english_name": "2 Thessalonians",
+    "english_folder": "2 Thessalonians",
+    "english_aliases": [
+      "2 Thessalonians"
+    ],
+    "swahili_name": "2 Wathesalonike",
+    "swahili_folder": "2_Wathesalonike",
+    "swahili_aliases": [
+      "2 Wathesalonike"
+    ]
+  },
+  {
+    "id": 54,
+    "number": 54,
+    "testament": "NT",
+    "english_name": "1 Timothy",
+    "english_folder": "1 Timothy",
+    "english_aliases": [
+      "1 Timothy"
+    ],
+    "swahili_name": "1 Timotheo",
+    "swahili_folder": "1_Timotheo",
+    "swahili_aliases": [
+      "1 Timotheo"
+    ]
+  },
+  {
+    "id": 55,
+    "number": 55,
+    "testament": "NT",
+    "english_name": "2 Timothy",
+    "english_folder": "2 Timothy",
+    "english_aliases": [
+      "2 Timothy"
+    ],
+    "swahili_name": "2 Timotheo",
+    "swahili_folder": "2_Timotheo",
+    "swahili_aliases": [
+      "2 Timotheo"
+    ]
+  },
+  {
+    "id": 56,
+    "number": 56,
+    "testament": "NT",
+    "english_name": "Titus",
+    "english_folder": "Titus",
+    "english_aliases": [
+      "Titus"
+    ],
+    "swahili_name": "Tito",
+    "swahili_folder": "Tito",
+    "swahili_aliases": [
+      "Tito"
+    ]
+  },
+  {
+    "id": 57,
+    "number": 57,
+    "testament": "NT",
+    "english_name": "Philemon",
+    "english_folder": "Philemon",
+    "english_aliases": [
+      "Philemon"
+    ],
+    "swahili_name": "Filemoni",
+    "swahili_folder": "Filemoni",
+    "swahili_aliases": [
+      "Filemoni"
+    ]
+  },
+  {
+    "id": 58,
+    "number": 58,
+    "testament": "NT",
+    "english_name": "Hebrews",
+    "english_folder": "Hebrews",
+    "english_aliases": [
+      "Hebrews"
+    ],
+    "swahili_name": "Waebrania",
+    "swahili_folder": "Waebrania",
+    "swahili_aliases": [
+      "Waebrania"
+    ]
+  },
+  {
+    "id": 59,
+    "number": 59,
+    "testament": "NT",
+    "english_name": "James",
+    "english_folder": "James",
+    "english_aliases": [
+      "James"
+    ],
+    "swahili_name": "Yakobo",
+    "swahili_folder": "Yakobo",
+    "swahili_aliases": [
+      "Yakobo"
+    ]
+  },
+  {
+    "id": 60,
+    "number": 60,
+    "testament": "NT",
+    "english_name": "1 Peter",
+    "english_folder": "1 Peter",
+    "english_aliases": [
+      "1 Peter"
+    ],
+    "swahili_name": "1 Petro",
+    "swahili_folder": "1_Petro",
+    "swahili_aliases": [
+      "1 Petro"
+    ]
+  },
+  {
+    "id": 61,
+    "number": 61,
+    "testament": "NT",
+    "english_name": "2 Peter",
+    "english_folder": "2 Peter",
+    "english_aliases": [
+      "2 Peter"
+    ],
+    "swahili_name": "2 Petro",
+    "swahili_folder": "2_Petro",
+    "swahili_aliases": [
+      "2 Petro"
+    ]
+  },
+  {
+    "id": 62,
+    "number": 62,
+    "testament": "NT",
+    "english_name": "1 John",
+    "english_folder": "1 John",
+    "english_aliases": [
+      "1 John"
+    ],
+    "swahili_name": "1 Yohana",
+    "swahili_folder": "1_Yohana",
+    "swahili_aliases": [
+      "1 Yohana"
+    ]
+  },
+  {
+    "id": 63,
+    "number": 63,
+    "testament": "NT",
+    "english_name": "2 John",
+    "english_folder": "2 John",
+    "english_aliases": [
+      "2 John"
+    ],
+    "swahili_name": "2 Yohana",
+    "swahili_folder": "2_Yohana",
+    "swahili_aliases": [
+      "2 Yohana"
+    ]
+  },
+  {
+    "id": 64,
+    "number": 64,
+    "testament": "NT",
+    "english_name": "3 John",
+    "english_folder": "3 John",
+    "english_aliases": [
+      "3 John"
+    ],
+    "swahili_name": "3 Yohana",
+    "swahili_folder": "3_Yohana",
+    "swahili_aliases": [
+      "3 Yohana"
+    ]
+  },
+  {
+    "id": 65,
+    "number": 65,
+    "testament": "NT",
+    "english_name": "Jude",
+    "english_folder": "Jude",
+    "english_aliases": [
+      "Jude"
+    ],
+    "swahili_name": "Yuda",
+    "swahili_folder": "Yuda",
+    "swahili_aliases": [
+      "Yuda"
+    ]
+  },
+  {
+    "id": 66,
+    "number": 66,
+    "testament": "NT",
+    "english_name": "Revelation",
+    "english_folder": "Revelation",
+    "english_aliases": [
+      "Revelation"
+    ],
+    "swahili_name": "Ufunuo",
+    "swahili_folder": "Ufunuo",
+    "swahili_aliases": [
+      "Ufunuo"
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+source/english/
+source/swahili/
+reports/*.tmp
